@@ -212,23 +212,59 @@ header{
 
 /* Tablets / landscape phones */
 @media (max-width: 768px){
-    .hero-text h1{ font-size: 28px; }
-    .hero-text p{ font-size: 16px; }
+    .hero-section{
+        min-height: 100vh;
+    }
+
+    .hero-text{
+        width: 90%;
+        padding: 0 12px;
+        top: 50%;
+        transform: translate(-50%, -50%);
+    }
+
+    .hero-text h1{
+        line-height: 1.25;
+    }
+
+    .hero-text p{
+        line-height: 1.5;
+    }
+
     .hero-btn{ font-size: 14px; padding: 8px 20px; }
 }
 
 /* Mobile phones */
 @media (max-width: 480px){
-    .hero-text h1{ font-size: 22px; }
-    .hero-text p{ font-size: 14px; }
-    .hero-btn{ font-size: 12px; padding: 6px 18px; }
+    .hero-text{
+        width: 95%;
+    }
+
+    .hero-text h1{
+        font-size: 22px;
+        margin-bottom: 10px;
+    }
+
+    .hero-text p{
+        font-size: 14px;
+        margin-bottom: 18px;
+    }
+
+    .hero-btn{
+        padding: 10px 22px;
+        font-size: 14px;
+    }
 }
 
 /* Very small phones */
 @media (max-width: 360px){
-    .hero-text h1{ font-size: 20px; }
-    .hero-text p{ font-size: 12px; }
-    .hero-btn{ font-size: 11px; padding: 5px 15px; }
+    .hero-text h1{
+        font-size: 20px;
+    }
+
+    .hero-text p{
+        font-size: 13px;
+    }
 }
 
 /* RESPONSIVE */
@@ -440,6 +476,14 @@ header{
 
 /* Small Tablets / Large Phones */
 @media (max-width: 768px) {
+  .hero-section{
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+  .masonry-grid{
+    margin-top: 0;
+    padding-top: 10px;
+  }
   .pig-item {
     height: 380px;
   }
@@ -450,8 +494,12 @@ header{
 
 /* Mobile */
 @media (max-width: 480px) {
+  .hero-section{
+    min-height: auto;
+    height: auto;
+  }
   .masonry-grid {
-    padding: 0 10px;
+    padding: 0 5px;
   }
   .pig-item {
     height: 360px;
